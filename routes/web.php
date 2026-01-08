@@ -15,4 +15,6 @@ Route::get('/home', [App\Http\Controllers\HomeController::class, 'index'])->name
 Route::get('/mahasiswa', [App\Http\Controllers\mahasiswaController::class, 'index']);
 Route::get('/mahasiswa/create', [App\Http\Controllers\mahasiswaController::class, 'create']);
 Route::post('/mahasiswa', [App\Http\Controllers\mahasiswaController::class, 'store']);
-Route::get('/mahasiswa{id}/edit', [App\Http\Controllers\mahasiswaController::class, 'index']);
+Route::get('/mahasiswa{id}/edit', [App\Http\Controllers\mahasiswaController::class, 'edit']);
+Route::put('/mahasiswa/{id}', [App\Http\Controllers\mahasiswaController::class, 'update']);
+Route::delete('/mahasiswa/{id}', [App\Http\Controllers\mahasiswaController::class, 'destroy']);

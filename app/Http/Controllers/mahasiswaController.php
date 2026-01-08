@@ -50,7 +50,8 @@ class mahasiswaController extends Controller
      */
     public function edit(string $id)
     {
-        //
+        $row = mahasiswa::findOrFail($id);
+        return view('mahasiswa.edit', compact('row'));
     }
 
     /**
@@ -58,7 +59,12 @@ class mahasiswaController extends Controller
      */
     public function update(Request $request, string $id)
     {
-        //
+        $row = mahasiswa::findOrFail($id);
+        $row->update([
+            'mahasiswa_nim' => $request->mahasiswa_nim,
+            'mahasiswa_nama' => $request->mahasiswa_nama,
+            'mahasiswa_alamat' => $request->mahasiswa_alamat,
+        ]);
     }
 
     /**
@@ -66,6 +72,9 @@ class mahasiswaController extends Controller
      */
     public function destroy(string $id)
     {
-        //
+        $row = mahasiswa::findOrFail($id);
+        $row->delete();
+
+        return redirect('mahasiswa');
     }
 }
