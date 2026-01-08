@@ -2,12 +2,12 @@
 
 @section('content')
 
-    <h2>Tambah Mahasiswa</h2>
+    <h2>Tambah Penduduk</h2>
 
     <form action="{{ url('mahasiswa') }}" method="POST">
         @csrf
         <div class="mb-3">
-            <label for="mahasiswa_nim" class="form-label fw-bold">NIM</label>
+            <label for="mahasiswa_nim" class="form-label fw-bold">NIK</label>
             <input type="text" class="form-control" name="mahasiswa_nim" id="mahasiswa_nim" required>
         </div>
         <div class="mb-3">

@@ -2,14 +2,14 @@
 
 @section('content')
 
-<h2>Mahasiswa</h2>
+<h2>Penduduk</h2>
 
 <a href="{{ url('mahasiswa/create') }}" class="btn btn-primary mb-3">Tambah Data</a>
 
 <table class="table table-bordered">
     <thead>
         <tr>
-            <th>NIM</th>
+            <th>NIK</th>
             <th>Nama</th>
             <th>Alamat</th>
             <th>Aksi</th>
